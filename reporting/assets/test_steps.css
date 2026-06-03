@@ -1,0 +1,158 @@
+.test-steps-container {
+    margin: 1em 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #fafafa;
+}
+
+.steps-toggle-btn {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75em 1em;
+    border: none;
+    background: #f0f0f0;
+    cursor: pointer;
+    font-weight: 600;
+    text-align: left;
+}
+
+.steps-toggle-btn:hover {
+    background: #e8e8e8;
+}
+
+.steps-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+}
+
+.steps-content.expanded {
+    max-height: 5000px;
+    padding: 0.5em 1em 1em;
+}
+
+.steps-list {
+    margin: 0;
+    padding-left: 1.5em;
+}
+
+.step-item {
+    margin-bottom: 0.75em;
+    padding: 0.5em;
+    border-left: 3px solid #ccc;
+    list-style-position: outside;
+}
+
+.step-item.passed {
+    border-left-color: #28a745;
+}
+
+.step-item.failed {
+    border-left-color: #dc3545;
+}
+
+.step-item.skipped {
+    border-left-color: #ffc107;
+}
+
+.step-header {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5em;
+    flex-wrap: wrap;
+}
+
+.step-icon.passed {
+    color: #28a745;
+}
+
+.step-icon.failed {
+    color: #dc3545;
+}
+
+.step-icon.skipped {
+    color: #856404;
+}
+
+.step-description {
+    flex: 1;
+    font-weight: 500;
+}
+
+.step-timestamp {
+    color: #666;
+    font-size: 0.85em;
+}
+
+.step-details {
+    margin-top: 0.25em;
+    color: #555;
+    font-size: 0.9em;
+}
+
+.step-screenshot-container {
+    margin-top: 0.5em;
+}
+
+.step-screenshot-btn {
+    padding: 0.25em 0.75em;
+    cursor: pointer;
+    font-size: 0.85em;
+}
+
+.step-screenshot {
+    display: none;
+    margin-top: 0.5em;
+}
+
+.step-screenshot.visible {
+    display: block;
+}
+
+.step-screenshot img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #ddd;
+}
+
+.step-additional-info {
+    margin-top: 0.5em;
+    border: 1px solid #e0e0e0;
+    border-radius: 3px;
+}
+
+.step-additional-info-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.35em 0.5em;
+    background: #f5f5f5;
+    cursor: pointer;
+    font-size: 0.9em;
+}
+
+.step-additional-info-content {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 0.5em;
+}
+
+.step-additional-info-content.expanded {
+    max-height: 500px;
+    padding: 0.5em;
+}
+
+.step-info-item {
+    margin: 0.25em 0;
+    font-size: 0.9em;
+}
+
+.step-info-key {
+    font-weight: 600;
+}
+
+.step-info-value {
+    color: #333;
+}
